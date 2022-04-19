@@ -14,7 +14,8 @@ The DDS image is converted to .png encoded as Base64. The new ships file format 
 a JSON file with all images encoded in base64 in a field.
 
 The recognition manual parser and SubSkipper core will then reconvert from the JSON file to
-lists of ship objects. Initially the file format was XML since it was 2015 when I started working
+lists of ship objects which will subsequently be made into the various recognition manuals probably in HTML only.
+Initially the file format was XML since it was 2015 when I started working
 on this and XML seemed a good idea at the time but JSON is more convenient and reusable now that I 
 have worked with it (especially in Android).
 
